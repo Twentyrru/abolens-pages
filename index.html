@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abolens</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --accent: #b936dc;
+      --text: #15131a;
+      --muted: #676270;
+      --background: #f7f3ff;
+      --surface: rgba(255, 255, 255, 0.82);
+      --border: rgba(40, 34, 50, 0.10);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f7f2ff;
+        --muted: #b6afc2;
+        --background: #0c0a10;
+        --surface: rgba(28, 25, 35, 0.82);
+        --border: rgba(255, 255, 255, 0.12);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(185, 54, 220, 0.22), transparent 32rem),
+        var(--background);
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    section {
+      padding: 34px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: 0 18px 46px rgba(30, 12, 48, 0.10);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: white;
+      background: var(--accent);
+      font-weight: 800;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <h1>Abolens</h1>
+      <p>Abolens helps users track subscriptions, renewal dates, and recurring expenses.</p>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
